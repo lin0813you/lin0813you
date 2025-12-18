@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi everyone 👋 I'm seeYou
 
-<!--
-**lin0813you/lin0813you** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+- 🎓 Computer Science undergraduate student
+- 💡 Interested in building practical software and learning new technologies
 
-Here are some ideas to get you started:
+## Skills
+- ✅ Strong: **Python**, **Java**
+- 📌 Familiar with: **JavaScript**, basic web development (**HTML**, **CSS**)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning / Interested in
+- 🤖 **AI Agent**
+- 🔎 **RAG** (Retrieval-Augmented Generation)
+- 🔧 Basic **API** design & integration (e.g., RESTful API, third-party API integration)
+
+## Contact
+- 📫 Email: lin32247070@gmail.com
+
