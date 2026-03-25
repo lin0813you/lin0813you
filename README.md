@@ -9,8 +9,8 @@
 - 📌 Familiar with: **JavaScript**, basic web development (**HTML**, **CSS**)
 
 ## Currently learning / Interested in
-- 🤖 **AI Agent**
-- 🔎 **RAG** (Retrieval-Augmented Generation)
+- 🤖 **ROS2**
+- 🔎 **RAG** (Retrieval-Augmented Generation)、**AI Agent**
 - 🔧 Basic **API** design & integration (e.g., RESTful API, third-party API integration)
 
 ## Contact
